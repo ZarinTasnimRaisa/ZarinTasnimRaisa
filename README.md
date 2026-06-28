@@ -1,56 +1,57 @@
-# Hi, I'm Zarin Tasnim Raisa 👋
+```markdown
+# Hi, I'm Zarin Tasnim Raisa
 
-<img align="right" width="420" src="YOUR_NEW_BANNER_LINK"/>
+<img align="right" width="420" src="YOUR_CYBERPUNK_IMAGE_LINK">
 
 <p align="left">
-<img src="https://komarev.com/ghpvc/?username=ZarinTasnimRaisa&label=Profile%20Views&color=8A2BE2&style=flat"/>
+  <img src="https://komarev.com/ghpvc/?username=ZarinTasnimRaisa&label=Profile%20Views&color=6A5ACD&style=flat"/>
 </p>
-
-## 👩‍💻 About Me
-
-🎓 Final year BSc in Computer Science & Engineering
-
-🔐 Passionate about Cybersecurity, Digital Forensics, Blockchain and AI
-
-🧠 Currently researching Federated Learning, TPM-based Trust Models and Blockchain Security
-
-🌱 Exploring Offensive Security, Linux, Cloud Security and Threat Intelligence
-
-🌐 Cisco CCNA Certified
-
-💙 Founder of BRACU EcoFriends — promoting compassionate coexistence between humans and animals
-
-✍️ Sometimes I write poems when code isn't enough.
 
 ---
 
-## 💻 Tech Stack
+## About Me
 
-### Languages
+Final-year B.Sc. student in Computer Science & Engineering at BRAC University.
+
+I enjoy building secure systems and continuously expanding my knowledge in cybersecurity, networking, blockchain, and digital forensics.
+
+Currently working on my undergraduate thesis:
+
+**DLTF — A Dual-Layer Trust Framework for Federated Learning: On-Chain Filtering Integrated with TPM-Based Off-Chain Trust**
+
+Beyond technology, I have been volunteering for animal welfare at my university for more than two years. Recently, I also started sharing my thoughts through poetry.
+
+---
+
+## Interests
+
+- Cybersecurity
+- Network Security
+- Digital Forensics
+- Blockchain
+- Federated Learning
+- Linux
+- Ethical Hacking
+
+---
+
+## Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,bash"/>
+<img src="https://skillicons.dev/icons?i=python,c,java,js,html,css,bash"/>
 </p>
 
 ---
 
-### Frontend
+## Frameworks & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,vite,bootstrap,tailwind"/>
 </p>
 
 ---
 
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-</p>
-
----
-
-### Database
+## Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase"/>
@@ -58,34 +59,7 @@
 
 ---
 
-### Cybersecurity
-
-- Kali Linux
-- Wireshark
-- Cisco Packet Tracer
-- Burp Suite
-- Nmap
-- Metasploit
-- OpenSSL
-- Digital Forensics
-
----
-
-### Networking
-
-- Cisco CCNA
-- Routing & Switching
-- IPv4 / IPv6
-- VLAN
-- ACL
-- OSPF
-- NAT
-- DHCP
-- DNS
-
----
-
-### Operating Systems
+## Operating Systems
 
 <p>
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows"/>
@@ -93,7 +67,7 @@
 
 ---
 
-### Tools
+## Development Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
@@ -101,21 +75,78 @@
 
 ---
 
-## 📚 Current Research
+## Networking
 
-🔹 Federated Learning
+Cisco CCNA Curriculum Completed
 
-🔹 Blockchain Trust Frameworks
+- Introduction to Networks (CCNA 1)
+- Switching, Routing & Wireless Essentials (CCNA 2)
+- Enterprise Networking, Security & Automation (CCNA 3)
 
-🔹 Trusted Platform Module (TPM)
+Hands-on experience with:
 
-🔹 AI Security
-
-🔹 Digital Forensics
+- IPv4 & IPv6
+- VLAN
+- STP
+- EtherChannel
+- OSPF
+- ACL
+- NAT
+- DHCP
+- DNS
+- Static & Dynamic Routing
+- Network Troubleshooting
 
 ---
 
-## 📈 GitHub Stats
+## Cybersecurity
+
+Experience working with tools including:
+
+- Kali Linux
+- Wireshark
+- Nmap
+- Burp Suite
+- Cisco Packet Tracer
+- Metasploit Framework
+- OpenSSL
+- VirtualBox
+- VMware
+
+Always learning new tools and techniques.
+
+---
+
+## Current Project
+
+**Dual-Layer Trust Framework for Federated Learning**
+
+Repository:
+
+https://github.com/ZarinTasnimRaisa/DLTF
+
+Focus Areas
+
+- Federated Learning
+- Blockchain
+- Trusted Platform Module (TPM)
+- Trust Management
+- Secure AI Systems
+
+---
+
+## Featured Projects
+
+- DLTF — Federated Learning Trust Framework
+- EcoFriends
+- Bookstore Management System (x86 Assembly)
+- Computer Graphics (OpenGL)
+- Networking Labs
+- Web Development Projects
+
+---
+
+## GitHub Statistics
 
 <p align="center">
 
@@ -125,14 +156,26 @@
 
 </p>
 
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZarinTasnimRaisa&layout=compact&theme=tokyonight"/>
+
+</p>
+
 ---
 
-## 🌐 Connect with Me
+## Connect
 
-[LinkedIn](YOUR_LINK)
+LinkedIn
 
-[Facebook](YOUR_FACEBOOK)
+https://www.linkedin.com/in/zarin-tasnim-raisa-032998292
 
-[Instagram](YOUR_INSTAGRAM)
+Facebook
 
-Email: YOUR_EMAIL
+https://www.facebook.com/profile.php?id=100080031728032
+
+Instagram
+
+https://www.instagram.com/z_a_r_i_n__t_a_s_n_i_m_
+
+```
