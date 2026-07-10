@@ -1,4 +1,3 @@
-```markdown
 # Hi, I'm Zarin Tasnim Raisa
 
 <img align="right" width="420" src="YOUR_CYBERPUNK_IMAGE_LINK">
@@ -16,7 +15,6 @@ Final-year B.Sc. student in Computer Science & Engineering at BRAC University.
 I enjoy building secure systems and continuously expanding my knowledge in cybersecurity, networking, blockchain, and digital forensics.
 
 Currently working on my undergraduate thesis:
-
 **DLTF — A Dual-Layer Trust Framework for Federated Learning: On-Chain Filtering Integrated with TPM-Based Off-Chain Trust**
 
 Beyond technology, I have been volunteering for animal welfare at my university for more than two years. Recently, I also started sharing my thoughts through poetry.
@@ -77,7 +75,7 @@ Beyond technology, I have been volunteering for animal welfare at my university 
 
 ## Networking
 
-Cisco CCNA Curriculum Completed
+Cisco CCNA Curriculum Completed:
 
 - Introduction to Networks (CCNA 1)
 - Switching, Routing & Wireless Essentials (CCNA 2)
@@ -121,11 +119,9 @@ Always learning new tools and techniques.
 
 **Dual-Layer Trust Framework for Federated Learning**
 
-Repository:
+Repository: [github.com/ZarinTasnimRaisa/DLTF](https://github.com/ZarinTasnimRaisa/DLTF)
 
-https://github.com/ZarinTasnimRaisa/DLTF
-
-Focus Areas
+Focus Areas:
 
 - Federated Learning
 - Blockchain
@@ -149,33 +145,17 @@ Focus Areas
 ## GitHub Statistics
 
 <p align="center">
-
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=ZarinTasnimRaisa&show_icons=true&theme=tokyonight"/>
-
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ZarinTasnimRaisa&theme=tokyonight"/>
-
 </p>
-
 <p align="center">
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZarinTasnimRaisa&layout=compact&theme=tokyonight"/>
-
 </p>
 
 ---
 
 ## Connect
 
-LinkedIn
-
-https://www.linkedin.com/in/zarin-tasnim-raisa-032998292
-
-Facebook
-
-https://www.facebook.com/profile.php?id=100080031728032
-
-Instagram
-
-https://www.instagram.com/z_a_r_i_n__t_a_s_n_i_m_
-
-```
+- [LinkedIn](https://www.linkedin.com/in/zarin-tasnim-raisa-032998292)
+- [Facebook](https://www.facebook.com/profile.php?id=100080031728032)
+- [Instagram](https://www.instagram.com/z_a_r_i_n__t_a_s_n_i_m_)
